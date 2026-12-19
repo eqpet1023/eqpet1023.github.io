@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>【提案用デモ】希望塾 宇都宮教室｜宇都宮市西の学習塾</title>
+<meta name="description" content="希望塾 宇都宮教室様へのホームページ制作のご提案用デモです。">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:56px}
+body{background:var(--outer);color:var(--ink);font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic Medium","Yu Gothic","Noto Sans JP",Meiryo,sans-serif;font-size:15px;line-height:1.85;overflow-wrap:anywhere}
+.page{max-width:480px;margin:0 auto;background:var(--bg);min-height:100vh;padding-bottom:92px;position:relative;box-shadow:0 0 40px rgba(0,0,0,.12)}
+.demo{position:sticky;top:0;z-index:20;background:#1b1b1b;color:#fff;font-size:11.5px;line-height:1.4;padding:8px 14px;display:flex;gap:10px;align-items:center}
+.demo b{background:#ffe04a;color:#1b1b1b;padding:2px 8px;border-radius:3px;white-space:nowrap}
+section{padding:48px 22px}
+h1,h2,h3{line-height:1.45;text-wrap:balance;word-break:auto-phrase}
+h2{font-size:23px;margin-bottom:14px}
+h3{font-size:16.5px}
+a{color:inherit}
+.tbc{display:inline-block;border:1px dashed currentColor;border-radius:4px;padding:0 7px;font-size:12px;line-height:1.7;font-weight:600;color:var(--tbc);background:var(--tbcbg);font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic Medium","Yu Gothic","Noto Sans JP",Meiryo,sans-serif;letter-spacing:0;white-space:nowrap}
+.memo{margin-top:22px;border-left:4px solid var(--accent);background:var(--soft);padding:13px 15px;font-size:13.5px;line-height:1.75}
+.memo b{display:block;font-size:12px;color:var(--accent)}
+dl.info{border-top:1px solid var(--line)}
+dl.info div{display:grid;grid-template-columns:92px 1fr;gap:10px;padding:13px 0;border-bottom:1px solid var(--line)}
+dl.info dt{font-weight:700;font-size:13.5px}
+dl.info dd{font-size:14px}
+.btn{display:block;width:100%;border:0;font:inherit;font-weight:700;text-align:center;text-decoration:none;padding:15px 12px;cursor:pointer;background:var(--accent);color:var(--onaccent);border-radius:var(--r)}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.fixed{position:fixed;z-index:30;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:480px;display:grid;grid-template-columns:1fr 1.35fr;gap:9px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--bar)}
+.fixed button{font:inherit;font-weight:700;font-size:14.5px;min-height:52px;cursor:pointer;border-radius:var(--r);border:1.5px solid var(--barline);background:transparent;color:var(--bartext)}
+.fixed button:last-child{background:var(--accent);color:var(--onaccent);border-color:var(--accent)}
+.map{height:170px;margin-top:20px;position:relative;overflow:hidden;background:linear-gradient(var(--road),var(--road)) 0 62%/100% 16px no-repeat,linear-gradient(var(--road),var(--road)) 34% 0/12px 100% no-repeat,linear-gradient(var(--road),var(--road)) 78% 0/8px 100% no-repeat,linear-gradient(var(--road),var(--road)) 0 22%/100% 7px no-repeat,var(--mapbg)}
+.map::before{content:"";position:absolute;left:50%;top:38%;width:26px;height:26px;margin-left:-13px;background:var(--accent);border-radius:50% 50% 50% 0;transform:rotate(-45deg)}
+.map span{position:absolute;left:10px;bottom:9px;background:#fff;color:#222;font-size:11.5px;padding:2px 9px}
+footer{padding:26px 22px 34px;font-size:12px;line-height:1.8;border-top:1px solid var(--line)}
+dialog{margin:auto;max-width:330px;width:calc(100% - 40px);border:0;border-radius:10px;padding:24px 22px;color:#1b1b1b;font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic Medium","Yu Gothic","Noto Sans JP",Meiryo,sans-serif;font-size:14px}
+dialog::backdrop{background:rgba(0,0,0,.55)}
+dialog p{margin-bottom:16px}
+dialog button{width:100%;min-height:46px;font:inherit;font-weight:700;border:0;border-radius:6px;background:#1b1b1b;color:#fff;cursor:pointer}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+:root{--outer:#cbd3e4;--bg:#fff;--ink:#14264d;--accent:#1d4fc4;--onaccent:#fff;--soft:#eef2fc;--line:#c9d3ea;--tbc:#8a3d00;--tbcbg:#fff4e0;--r:6px;--bar:#14264d;--barline:#8fa3d0;--bartext:#fff;--mapbg:#e4eaf7;--road:#fff}
+.fixed button:last-child{background:#ffd02e;color:#14264d;border-color:#ffd02e}
+.hero{padding:24px 22px 176px;position:relative;overflow:hidden;background:linear-gradient(#dbe4f8 1px,transparent 1px) 0 0/100% 26px,linear-gradient(90deg,#dbe4f8 1px,transparent 1px) 0 0/26px 100%,#f8faff}
+.hero .name{font-weight:800;font-size:19px}
+.hero h1{font-size:min(37px,9.6vw);line-height:1.4;font-weight:800;margin:40px 0 16px}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 62%,#ffd02e 62%)}
+.hero::before,.hero::after{content:"";position:absolute;bottom:0}
+.hero::after{left:0;right:0;height:110px;background:var(--accent);clip-path:polygon(0 78%,22% 62%,40% 70%,64% 34%,80% 42%,100% 0,100% 100%,0 100%)}
+.hero::before{right:26px;bottom:104px;width:54px;height:54px;border-radius:50%;background:#ffd02e}
+.feat{background:var(--accent);color:#fff}
+.feat article{padding:18px 0;border-top:1px solid #6c90e2}
+.feat h3{font-size:18px;margin-bottom:4px}
+.feat p{font-size:14px}
+.course{display:grid;gap:12px;margin-top:16px}
+.course div{border:2px solid var(--ink);border-radius:6px;display:grid;grid-template-columns:86px 1fr}
+.course h3{background:var(--ink);color:#fff;display:grid;place-items:center;font-size:18px}
+.course p{padding:14px;font-size:14px;line-height:2}
+.result{background:var(--soft)}
+.result ul{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.result li{list-style:none;background:#fff;border:2px dashed #9db0dc;border-radius:6px;padding:20px 8px;text-align:center;font-size:13.5px}
+.result .memo{background:#fff}
+form{display:grid;gap:15px;margin-top:18px}
+label{font-weight:700;font-size:14px;display:grid;gap:5px}
+input,select{font:inherit;font-size:16px;font-weight:400;padding:12px;border:1.5px solid #8496c0;border-radius:6px;background:#fff;color:var(--ink);width:100%}
+</style>
+</head>
+<body>
+<div class="page">
+<div class="demo"><b>提案用デモ</b><span>ホームページ制作のご提案用の見本です。公式サイトではありません。</span></div>
+<header class="hero"><div class="name">希望塾 宇都宮教室</div><h1>「わかった」を、<br><em>次の一歩に。</em></h1><p>宇都宮市西の学習塾です。<br>まずは体験授業で、教室の雰囲気をお確かめください。</p></header>
+<section class="feat"><h2>希望塾の特色</h2><article><h3>授業の進め方</h3><p>集団か個別か、人数や教材など、授業の形を伝える枠です。 <span class="tbc">要確認</span></p></article><article><h3>講師について</h3><p>指導歴や担当教科を、講師の言葉と一緒に載せる枠です。 <span class="tbc">要確認</span></p></article><article><h3>家庭との連絡</h3><p>面談や学習状況の共有方法を載せる枠です。 <span class="tbc">要確認</span></p></article></section>
+<section><h2>コース紹介</h2><div class="course"><div><h3>小学生</h3><p>対象学年・教科 <span class="tbc">要確認</span><br>曜日・時間 <span class="tbc">要確認</span><br>月謝 <span class="tbc">要確認</span></p></div><div><h3>中学生</h3><p>対象学年・教科 <span class="tbc">要確認</span><br>曜日・時間 <span class="tbc">要確認</span><br>月謝 <span class="tbc">要確認</span></p></div><div><h3>高校生</h3><p>対象学年・教科 <span class="tbc">要確認</span><br>曜日・時間 <span class="tbc">要確認</span><br>月謝 <span class="tbc">要確認</span></p></div></div></section>
+<section class="result"><h2>合格実績</h2><p>年度を明記して掲載します。</p><ul><li>高校合格実績<br><span class="tbc">要確認</span></li><li>大学合格実績<br><span class="tbc">要確認</span></li><li>成績の変化<br><span class="tbc">要確認</span></li><li>卒業生の声<br><span class="tbc">要確認</span></li></ul><div class="memo"><b>提案メモ</b>実績は毎年更新しやすい表の形にします。年度更新もお任せいただけます。</div></section>
+<section id="trial"><h2>体験授業のお申し込み</h2><p>スマホから1分で申し込める、短いフォームをご提案します。</p><form autocomplete="off"><label>保護者のお名前<input type="text" name="n" placeholder="例：宇都宮 花子"></label><label>お子さまの学年<select name="g"><option>選んでください</option><option>小学生</option><option>中学生</option><option>高校生</option></select></label><label>電話番号<input type="tel" name="t" placeholder="例：000-0000-0000"></label><button class="btn" type="submit">この内容で申し込む（デモ）</button></form><div class="memo"><b>提案メモ</b>このデモでは、入力内容は送信も保存もされません。</div></section>
+<section style="padding-top:8px"><h2>教室情報</h2><dl class="info"><div><dt>教室名</dt><dd>希望塾 宇都宮教室</dd></div><div><dt>所在地</dt><dd>栃木県宇都宮市西 <span class="tbc">番地 要確認</span></dd></div><div><dt>開校時間</dt><dd><span class="tbc">要確認</span></dd></div><div><dt>休校日</dt><dd><span class="tbc">要確認</span></dd></div><div><dt>電話</dt><dd><span class="tbc">要確認</span></dd></div></dl><div class="map" role="img" aria-label="地図の掲載枠"><span>地図の掲載枠（イメージ）</span></div></section>
+<footer>このページは、希望塾 宇都宮教室様へのご提案のために作成した見本です。公式サイトではなく、監修も受けていません。<span class="tbc">要確認</span>と書かれた箇所は、正式な情報をうかがってから掲載します。</footer>
+</div>
+<div class="fixed"><button type="button" data-demo="電話は発信されません。本番では、押すと教室の番号に直接つながります。">電話で相談</button><button type="button" data-demo="申込は受け付けていません。本番では、体験申込フォームに移動します。">体験授業に申し込む</button></div>
+<dialog id="d" aria-labelledby="dt"><p id="dt"></p><button type="button" id="dc">閉じる</button></dialog>
+<script>
+(function(){var d=document.getElementById('d'),t=document.getElementById('dt');
+function show(m){t.textContent='提案用デモのため、'+m;if(d.showModal){d.showModal()}else{alert(t.textContent)}}
+document.querySelectorAll('[data-demo]').forEach(function(b){b.addEventListener('click',function(){show(b.getAttribute('data-demo'))})});
+document.querySelectorAll('form').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();show('入力内容は送信も保存もされません。本番では、ここから申込内容が届きます。')})});
+document.getElementById('dc').addEventListener('click',function(){d.close()});})();
+</script>
+</body>
+</html>

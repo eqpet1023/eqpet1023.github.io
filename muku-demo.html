@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>【提案用デモ】mUku（ムク）｜宇都宮市宮の内の美容室</title>
+<meta name="description" content="mUku様へのホームページ制作のご提案用デモです。">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:56px}
+body{background:var(--outer);color:var(--ink);font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic Medium","Yu Gothic","Noto Sans JP",Meiryo,sans-serif;font-size:15px;line-height:1.85;overflow-wrap:anywhere}
+.page{max-width:480px;margin:0 auto;background:var(--bg);min-height:100vh;padding-bottom:92px;position:relative;box-shadow:0 0 40px rgba(0,0,0,.12)}
+.demo{position:sticky;top:0;z-index:20;background:#1b1b1b;color:#fff;font-size:11.5px;line-height:1.4;padding:8px 14px;display:flex;gap:10px;align-items:center}
+.demo b{background:#ffe04a;color:#1b1b1b;padding:2px 8px;border-radius:3px;white-space:nowrap}
+section{padding:48px 22px}
+h1,h2,h3{line-height:1.45;text-wrap:balance;word-break:auto-phrase}
+h2{font-size:23px;margin-bottom:14px}
+h3{font-size:16.5px}
+a{color:inherit}
+.tbc{display:inline-block;border:1px dashed currentColor;border-radius:4px;padding:0 7px;font-size:12px;line-height:1.7;font-weight:600;color:var(--tbc);background:var(--tbcbg);font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic Medium","Yu Gothic","Noto Sans JP",Meiryo,sans-serif;letter-spacing:0;white-space:nowrap}
+.memo{margin-top:22px;border-left:4px solid var(--accent);background:var(--soft);padding:13px 15px;font-size:13.5px;line-height:1.75}
+.memo b{display:block;font-size:12px;color:var(--accent)}
+dl.info{border-top:1px solid var(--line)}
+dl.info div{display:grid;grid-template-columns:92px 1fr;gap:10px;padding:13px 0;border-bottom:1px solid var(--line)}
+dl.info dt{font-weight:700;font-size:13.5px}
+dl.info dd{font-size:14px}
+.btn{display:block;width:100%;border:0;font:inherit;font-weight:700;text-align:center;text-decoration:none;padding:15px 12px;cursor:pointer;background:var(--accent);color:var(--onaccent);border-radius:var(--r)}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.fixed{position:fixed;z-index:30;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:480px;display:grid;grid-template-columns:1fr 1.35fr;gap:9px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--bar)}
+.fixed button{font:inherit;font-weight:700;font-size:14.5px;min-height:52px;cursor:pointer;border-radius:var(--r);border:1.5px solid var(--barline);background:transparent;color:var(--bartext)}
+.fixed button:last-child{background:var(--accent);color:var(--onaccent);border-color:var(--accent)}
+.map{height:170px;margin-top:20px;position:relative;overflow:hidden;background:linear-gradient(var(--road),var(--road)) 0 62%/100% 16px no-repeat,linear-gradient(var(--road),var(--road)) 34% 0/12px 100% no-repeat,linear-gradient(var(--road),var(--road)) 78% 0/8px 100% no-repeat,linear-gradient(var(--road),var(--road)) 0 22%/100% 7px no-repeat,var(--mapbg)}
+.map::before{content:"";position:absolute;left:50%;top:38%;width:26px;height:26px;margin-left:-13px;background:var(--accent);border-radius:50% 50% 50% 0;transform:rotate(-45deg)}
+.map span{position:absolute;left:10px;bottom:9px;background:#fff;color:#222;font-size:11.5px;padding:2px 9px}
+footer{padding:26px 22px 34px;font-size:12px;line-height:1.8;border-top:1px solid var(--line)}
+dialog{margin:auto;max-width:330px;width:calc(100% - 40px);border:0;border-radius:10px;padding:24px 22px;color:#1b1b1b;font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic Medium","Yu Gothic","Noto Sans JP",Meiryo,sans-serif;font-size:14px}
+dialog::backdrop{background:rgba(0,0,0,.55)}
+dialog p{margin-bottom:16px}
+dialog button{width:100%;min-height:46px;font:inherit;font-weight:700;border:0;border-radius:6px;background:#1b1b1b;color:#fff;cursor:pointer}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+:root{--outer:#d5d9d2;--bg:#f4f5f1;--ink:#26302b;--accent:#2f5446;--onaccent:#fff;--soft:#e4e9e1;--line:#c5cdc4;--tbc:#7a4a12;--tbcbg:#fff6e2;--r:2px;--bar:#26302b;--barline:#8fa096;--bartext:#fff;--mapbg:#dfe5dc;--road:#fff}
+h1,h2,.score strong{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP","MS PMincho",serif;font-weight:600}
+.hero{position:relative;height:520px;background:linear-gradient(160deg,#25342d 0%,#39513f 55%,#6f7f62 100%);color:#fff;overflow:hidden}
+.hero svg{position:absolute;inset:0;width:100%;height:100%}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:300px;background:linear-gradient(transparent,rgba(26,38,31,.88) 62%)}
+.hero .name,.hero h1,.hero p{z-index:1}
+.hero .name{position:absolute;left:22px;top:22px;font-size:27px;font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP","MS PMincho",serif;line-height:1.2}
+.hero .name small{display:block;font:12px/1.6 "Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic Medium","Yu Gothic","Noto Sans JP",Meiryo,sans-serif}
+.hero h1{position:absolute;left:22px;bottom:78px;font-size:min(33px,9vw);line-height:1.5}
+.hero p{position:absolute;left:22px;bottom:34px;font-size:14px}
+.score{background:#26302b;color:#fff}
+.score .n{display:flex;align-items:flex-end;gap:16px;margin:4px 0 14px}
+.score strong{font-size:76px;line-height:1}
+.stars{font-size:21px;line-height:1.3;color:#e2c8a4;letter-spacing:2px}
+.score small{font-size:12px;line-height:1.7;display:block;color:#cdd6cf}
+.menu li{list-style:none;display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:16px 0;border-bottom:1px solid var(--line)}
+.menu li span:first-child{font-weight:700;font-size:16px}
+.steps{counter-reset:s;margin:20px 0 24px}
+.steps li{list-style:none;counter-increment:s;display:grid;grid-template-columns:38px 1fr;padding:12px 0}
+.steps li::before{content:counter(s);font:600 27px/1.2 "Hiragino Mincho ProN","Yu Mincho","Noto Serif JP","MS PMincho",serif;color:var(--accent)}
+.book{background:#e4e9e1}.book .memo{background:#f4f5f1}
+</style>
+</head>
+<body>
+<div class="page">
+<div class="demo"><b>提案用デモ</b><span>ホームページ制作のご提案用の見本です。公式サイトではありません。</span></div>
+<header class="hero"><svg viewBox="0 0 480 460" preserveAspectRatio="xMaxYMid slice" fill="none" aria-hidden="true"><path d="M150 -10C80 130 210 250 30 470" stroke="#c9a57c" stroke-opacity="0.25" stroke-width="1.0"/><path d="M156 -10C87 130 214 250 39 470" stroke="#8f6a48" stroke-opacity="0.84" stroke-width="1.8"/><path d="M162 -10C95 130 218 250 48 470" stroke="#e2c8a4" stroke-opacity="0.40" stroke-width="2.6"/><path d="M169 -10C102 130 222 250 56 470" stroke="#6d4d34" stroke-opacity="0.81" stroke-width="1.0"/><path d="M175 -10C109 130 226 250 65 470" stroke="#c9a57c" stroke-opacity="0.55" stroke-width="1.8"/><path d="M181 -10C117 130 230 250 74 470" stroke="#8f6a48" stroke-opacity="0.73" stroke-width="2.6"/><path d="M187 -10C124 130 234 250 83 470" stroke="#e2c8a4" stroke-opacity="0.67" stroke-width="1.0"/><path d="M193 -10C131 130 238 250 92 470" stroke="#6d4d34" stroke-opacity="0.62" stroke-width="1.8"/><path d="M200 -10C138 130 242 250 100 470" stroke="#c9a57c" stroke-opacity="0.77" stroke-width="2.6"/><path d="M206 -10C146 130 246 250 109 470" stroke="#8f6a48" stroke-opacity="0.49" stroke-width="1.0"/><path d="M212 -10C153 130 250 250 118 470" stroke="#e2c8a4" stroke-opacity="0.83" stroke-width="1.8"/><path d="M218 -10C160 130 254 250 127 470" stroke="#6d4d34" stroke-opacity="0.34" stroke-width="2.6"/><path d="M224 -10C168 130 258 250 136 470" stroke="#c9a57c" stroke-opacity="0.85" stroke-width="1.0"/><path d="M231 -10C175 130 262 250 144 470" stroke="#8f6a48" stroke-opacity="0.32" stroke-width="1.8"/><path d="M237 -10C182 130 266 250 153 470" stroke="#e2c8a4" stroke-opacity="0.83" stroke-width="2.6"/><path d="M243 -10C190 130 270 250 162 470" stroke="#6d4d34" stroke-opacity="0.47" stroke-width="1.0"/><path d="M249 -10C197 130 274 250 171 470" stroke="#c9a57c" stroke-opacity="0.78" stroke-width="1.8"/><path d="M255 -10C204 130 278 250 180 470" stroke="#8f6a48" stroke-opacity="0.60" stroke-width="2.6"/><path d="M262 -10C211 130 282 250 188 470" stroke="#e2c8a4" stroke-opacity="0.69" stroke-width="1.0"/><path d="M268 -10C219 130 286 250 197 470" stroke="#6d4d34" stroke-opacity="0.71" stroke-width="1.8"/><path d="M274 -10C226 130 290 250 206 470" stroke="#c9a57c" stroke-opacity="0.57" stroke-width="2.6"/><path d="M280 -10C233 130 294 250 215 470" stroke="#8f6a48" stroke-opacity="0.80" stroke-width="1.0"/><path d="M286 -10C241 130 298 250 224 470" stroke="#e2c8a4" stroke-opacity="0.43" stroke-width="1.8"/><path d="M293 -10C248 130 302 250 232 470" stroke="#6d4d34" stroke-opacity="0.84" stroke-width="2.6"/><path d="M299 -10C255 130 306 250 241 470" stroke="#c9a57c" stroke-opacity="0.27" stroke-width="1.0"/><path d="M305 -10C263 130 310 250 250 470" stroke="#8f6a48" stroke-opacity="0.85" stroke-width="1.8"/><path d="M311 -10C270 130 314 250 259 470" stroke="#e2c8a4" stroke-opacity="0.38" stroke-width="2.6"/><path d="M317 -10C277 130 318 250 268 470" stroke="#6d4d34" stroke-opacity="0.81" stroke-width="1.0"/><path d="M324 -10C284 130 322 250 276 470" stroke="#c9a57c" stroke-opacity="0.52" stroke-width="1.8"/><path d="M330 -10C292 130 326 250 285 470" stroke="#8f6a48" stroke-opacity="0.74" stroke-width="2.6"/><path d="M336 -10C299 130 330 250 294 470" stroke="#e2c8a4" stroke-opacity="0.65" stroke-width="1.0"/><path d="M342 -10C306 130 334 250 303 470" stroke="#6d4d34" stroke-opacity="0.64" stroke-width="1.8"/><path d="M348 -10C314 130 338 250 312 470" stroke="#c9a57c" stroke-opacity="0.75" stroke-width="2.6"/><path d="M355 -10C321 130 342 250 320 470" stroke="#8f6a48" stroke-opacity="0.51" stroke-width="1.0"/><path d="M361 -10C328 130 346 250 329 470" stroke="#e2c8a4" stroke-opacity="0.82" stroke-width="1.8"/><path d="M367 -10C336 130 350 250 338 470" stroke="#6d4d34" stroke-opacity="0.36" stroke-width="2.6"/><path d="M373 -10C343 130 354 250 347 470" stroke="#c9a57c" stroke-opacity="0.85" stroke-width="1.0"/><path d="M379 -10C350 130 358 250 356 470" stroke="#8f6a48" stroke-opacity="0.29" stroke-width="1.8"/><path d="M386 -10C357 130 362 250 364 470" stroke="#e2c8a4" stroke-opacity="0.84" stroke-width="2.6"/><path d="M392 -10C365 130 366 250 373 470" stroke="#6d4d34" stroke-opacity="0.44" stroke-width="1.0"/><path d="M398 -10C372 130 370 250 382 470" stroke="#c9a57c" stroke-opacity="0.79" stroke-width="1.8"/><path d="M404 -10C379 130 374 250 391 470" stroke="#8f6a48" stroke-opacity="0.58" stroke-width="2.6"/><path d="M410 -10C387 130 378 250 400 470" stroke="#e2c8a4" stroke-opacity="0.70" stroke-width="1.0"/><path d="M417 -10C394 130 382 250 408 470" stroke="#6d4d34" stroke-opacity="0.70" stroke-width="1.8"/><path d="M423 -10C401 130 386 250 417 470" stroke="#c9a57c" stroke-opacity="0.59" stroke-width="2.6"/><path d="M429 -10C409 130 390 250 426 470" stroke="#8f6a48" stroke-opacity="0.79" stroke-width="1.0"/></svg>
+<div class="name">mUku<small>ムク／美容室</small></div><h1>髪と、<br>ゆっくり向き合う。</h1><p>宇都宮市宮の内の美容室</p></header>
+<section class="score"><h2>お客様の声が、<br>いちばんの紹介状です。</h2><div class="n"><strong>4.87</strong><div><div class="stars" aria-hidden="true">★★★★★</div>口コミ 606件</div></div><small>ホットペッパービューティー掲載の平均点と件数（2026年12月19日時点）。平均点は直近1年間の集計です。</small>
+<div class="memo" style="color:var(--ink)"><b>提案メモ</b>口コミ本文は転載せず、許可をいただいたお客様の声をここに載せます。</div></section>
+<section><h2>メニューと料金</h2><ul class="menu"><li><span>カット</span><span class="tbc">料金 要確認</span></li><li><span>カラー</span><span class="tbc">料金 要確認</span></li><li><span>パーマ</span><span class="tbc">料金 要確認</span></li><li><span>縮毛矯正</span><span class="tbc">料金 要確認</span></li><li><span>トリートメント</span><span class="tbc">料金 要確認</span></li></ul>
+<div class="memo"><b>提案メモ</b>所要時間と「こんな方に」を一言添えると、初めての方が選びやすくなります。</div></section>
+<section class="book"><h2>予約は、お店のページから直接。</h2><p>空き状況の確認から予約までを、このページの中で完結できる形をご提案します。</p>
+<ol class="steps"><li><span>メニューを選ぶ</span></li><li><span>希望の日時を選ぶ</span></li><li><span>お名前と連絡先を入れて完了</span></li></ol>
+<button class="btn" type="button" data-demo="予約画面は開きません。本番では、自社の予約フォームが開きます。">予約画面を見る</button>
+<div class="memo"><b>提案メモ</b>予約サイトは新しいお客様との出会いに、自社予約は二回目からのお客様に。今の予約サイトと並べて使えます。</div></section>
+<section><h2>店舗情報・アクセス</h2><dl class="info"><div><dt>店名</dt><dd>mUku（ムク）</dd></div><div><dt>所在地</dt><dd>栃木県宇都宮市宮の内 <span class="tbc">番地 要確認</span></dd></div><div><dt>営業時間</dt><dd><span class="tbc">要確認</span></dd></div><div><dt>定休日</dt><dd><span class="tbc">要確認</span></dd></div><div><dt>駐車場</dt><dd><span class="tbc">要確認</span></dd></div><div><dt>電話</dt><dd><span class="tbc">要確認</span></dd></div></dl><div class="map" role="img" aria-label="地図の掲載枠"><span>地図の掲載枠（イメージ）</span></div></section>
+<footer>このページは、mUku様へのご提案のために作成した見本です。公式サイトではなく、監修も受けていません。<span class="tbc">要確認</span>と書かれた箇所は、正式な情報をうかがってから掲載します。</footer>
+</div>
+<div class="fixed"><button type="button" data-demo="電話は発信されません。本番では、押すとお店の番号に直接つながります。">電話する</button><button type="button" data-demo="予約画面は開きません。本番では、自社の予約フォームが開きます。">この店を予約する</button></div>
+<dialog id="d" aria-labelledby="dt"><p id="dt"></p><button type="button" id="dc">閉じる</button></dialog>
+<script>
+(function(){var d=document.getElementById('d'),t=document.getElementById('dt');
+function show(m){t.textContent='提案用デモのため、'+m;if(d.showModal){d.showModal()}else{alert(t.textContent)}}
+document.querySelectorAll('[data-demo]').forEach(function(b){b.addEventListener('click',function(){show(b.getAttribute('data-demo'))})});
+document.querySelectorAll('form').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();show('入力内容は送信も保存もされません。本番では、ここから申込内容が届きます。')})});
+document.getElementById('dc').addEventListener('click',function(){d.close()});})();
+</script>
+</body>
+</html>
